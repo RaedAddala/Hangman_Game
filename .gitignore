@@ -1,2 +1,18 @@
-# Project exclude paths
+# Java
+*.class
+*.jar
+hs_err_pid*.log
+
+# IntelliJ IDEA, Eclipse and VS Code
+.idea/
+*.iml
 /out/
+.classpath
+.project
+.settings/
+.vscode/
+/bin/
+
+# Operating system files
+.DS_Store
+Thumbs.db
